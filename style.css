@@ -27,13 +27,14 @@ body {
   color: var(--text-light);
   line-height: 1.6;
   padding: 24px;
+  direction: rtl;
+  text-align: right;
 }
 
 img {
   max-width: 160px;
   height: auto;
   display: block;
-  margin-bottom: 24px;
 }
 
 header {
@@ -44,6 +45,10 @@ header {
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 28px;
   box-shadow: 0 20px 70px rgba(8, 17, 40, 0.35);
+}
+
+header img {
+  margin-bottom: 24px;
 }
 
 header h1 {
@@ -66,7 +71,7 @@ section div.centered-group {
   flex-direction: column;
 }
 
-section {
+section.timeline {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 32px;
@@ -129,6 +134,64 @@ body > p {
   font-size: 0.98rem;
   color: var(--intel-fade);
   text-align: center;
+}
+
+section.newsletter {
+  max-width: 980px;
+  margin: 0 auto 32px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+}
+
+section.newsletter h2 {
+  margin-bottom: 8px;
+}
+
+section.newsletter p {
+  opacity: 1;
+  margin-bottom: 18px;
+}
+
+section.newsletter form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+}
+
+section.newsletter label {
+  width: 100%;
+  font-size: 0.95rem;
+  color: var(--intel-glow);
+}
+
+section.newsletter input {
+  width: 240px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-light);
+}
+
+section.newsletter input::placeholder {
+  color: #d6e5ff;
+}
+
+section.newsletter button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: var(--intel-sky);
+  color: #051a3d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+section.newsletter button:hover {
+  background: #9cd0ff;
 }
 
 section div.featured {
@@ -263,6 +326,16 @@ section div.centered-card img {
   section {
     gap: 18px;
     grid-template-columns: 1fr;
+  }
+
+  section.newsletter form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  section.newsletter input,
+  section.newsletter button {
+    width: 100%;
   }
 
   section div.featured {

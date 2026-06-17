@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Intel: Sustainability Through the Ages</title>
+  <title>אינטל: קיימות לאורך השנים</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,48 +11,58 @@
   <!-- Header / Hero Section -->
   <header>
     <div>
-      <!-- Ask Copilot to teach you about `.svg`. 🙂 You'll need to resize the logo with CSS. -->
-      <img src="img/intel-header-logo.svg" alt="Intel Logo" />
-      <!-- Main Heading -->
+      <img src="img/intel-header-logo.svg" alt="לוגו אינטל" />
       <h1>
-        Sustainability Through the Ages
+        קיימות לאורך השנים
       </h1>
-
-      <!-- Subheading / Description -->
       <p>
-        Explore Intel's journey through time, discovering how our commitment
-        to innovation has shaped a more sustainable future for technology 
-        and our planet.
+        סיירו בדרך של אינטל לאורך הזמן, וגלו איך המחויבות לחדשנות
+        עיצבה עתיד בר-קיימא יותר לטכנולוגיה ולכדור הארץ.
       </p>
     </div>
   </header>
 
+  <section class="newsletter">
+    <h2>הירשמו לניוזלטר הקיימות</h2>
+    <p>
+      קבלו עדכונים על יוזמות סביבתיות, פתרונות חדשניים והתקדמות בתחום הקיימות.
+    </p>
+    <form>
+      <label for="name">שם</label>
+      <input type="text" id="name" name="name" placeholder="הקלידו את שמכם" />
+
+      <label for="email">אימייל</label>
+      <input type="email" id="email" name="email" placeholder="yourname@example.com" required />
+
+      <button type="submit">להירשם</button>
+    </form>
+  </section>
+
   <!-- Timeline Cards Section -->
-  <section>
+  <section class="timeline">
 
     <!-- Card 1: 1968 -->
     <div class="featured normal-text">
       <div class="text-content">
         <h2>1968</h2>
-        <h3>Intel Founded</h3>
+        <h3>הקמת אינטל</h3>
       </div>
-      <img src="img/9.jpg" alt="Early Intel technology illustration" />
+      <img src="img/9.jpg" alt="איור טכנולוגי של אינטל בתחילת הדרך" />
       <p>
-        Robert Noyce and Gordon Moore rename the newly formed company 
-        NM Electronics to Intel Corporation, laying the foundation for 
-        decades of technological innovation.
+        רוברט נויס וג'ורדאן מור משנים את שמה של החברה החדשה
+        מ-NM Electronics ל-Intel Corporation, ויוצרים את הבסיס
+        לשנים של חדשנות טכנולוגית.
       </p>
     </div>
 
     <!-- Card 2: 1971 -->
     <div class="centered-group normal-text">
       <h2>1971</h2>
-      <h3>First Microprocessor</h3>
-      <img src="img/0.jpg" alt="Microprocessor close-up on a circuit board" />
+      <h3>המעבד הראשון</h3>
+      <img src="img/0.jpg" alt="תמונה מקרוב של מעבד על לוח מעגלים" />
       <p>
-        Intel debuts the 4004, the world's first commercial microprocessor, 
-        igniting the microprocessor revolution and propelling the future 
-        of computing devices.
+        אינטל מציגה את ה-4004, המעבד המסחרי הראשון בעולם,
+        ומדליקה את מהפכת המיקרו-מעבדים.
       </p>
     </div>
 
@@ -60,10 +70,10 @@
     <div class="centered-group normal-text">
       <h2>1978</h2>
       <h3>8086 Processor</h3>
-      <img src="img/1.jpg" alt="Intel 8086 processor chip" />
+      <img src="img/1.jpg" alt="שבב Intel 8086" />
       <p>
-        Launch of the 8086 processor, establishing the x86 architecture 
-        that drives countless PCs and servers in the modern era.
+        השקת המעבד 8086, שמבסס את ארכיטקטורת x86
+        המניעה מחשבים אישיים ושרתי ענק בעשורים מאוחרים יותר.
       </p>
     </div>
 
@@ -71,11 +81,10 @@
     <div class="centered-group normal-text">
       <h2>1985</h2>
       <h3>386 Processor</h3>
-      <img src="img/2.jpg" alt="Intel 386 processor on a circuit board" />
+      <img src="img/2.jpg" alt="מעבד Intel 386 על לוח מעגלים" />
       <p>
-        Intel introduces the 386 processor with 32-bit architecture, 
-        ushering in a new era of performance and multitasking for 
-        personal computers.
+        אינטל מציגה את המעבד 386 עם ארכיטקטורה של 32 סיביות,
+        ומשחררת עידן חדש של ביצועים וריבוי משימות למחשבים האישיים.
       </p>
     </div>
 
@@ -83,65 +92,61 @@
     <div class="featured">
       <div class="text-content">
         <h2>2006</h2>
-        <h3>Peak GHG Emissions</h3>
+        <h3>שיא פליטת גזי חממה</h3>
       </div>
-      <img src="img/3.jpg" alt="Technology and emissions concept" />
+      <img src="img/3.jpg" alt="איור של טכנולוגיה ופליטות" />
       <p>
-        This year marks Intel's highest annual greenhouse gas emissions 
-        for operations. Over subsequent years, Intel invests heavily in 
-        chemical abatement, renewable energy, and energy-efficient 
-        manufacturing to reverse this trend.
+        בשנה זו נרשמה בפעילות אינטל הרמה הגבוהה ביותר של פליטות גזי חממה.
+        בשנים שלאחר מכן השקיעה החברה רבות בהפחתת כימיקלים,
+        באנרגיה מתחדשת ובייצור חסכוני באנרגיה.
       </p>
     </div>
 
     <!-- Card 6: 2020 -->
     <div class="centered-card">
       <h2>2020</h2>
-      <h3>RISE Strategy</h3>
-      <img src="img/4.jpg.png" alt="Processor technology for sustainability" />
+      <h3>אסטרטגיית RISE</h3>
+      <img src="img/4.jpg.png" alt="טכנולוגיה שממחישה קיימות" />
       <p>
-        Intel launches its RISE (Responsible, Inclusive, Sustainable, 
-        Enabling) strategy and 2030 goals, aiming to drive industry-wide 
-        progress on climate action, water stewardship, and waste reduction.
+        אינטל משיקה את אסטרטגיית RISE (אחראית, כוללת, בת-קיימא, ומאפשרת)
+        ואת מטרות 2030 שלה, במטרה לקדם שינוי בתחום האקלים,
+        ניהול מים והפחתת פסולת.
       </p>
     </div>
 
     <!-- Card 7: 2022 -->
     <div class="centered-card">
       <h2>2022</h2>
-      <h3>Net-Zero By 2040</h3>
-      <img src="img/5.jpg" alt="Semiconductor chip concept for renewable goals" />
+      <h3>אפס פליטות עד 2040</h3>
+      <img src="img/5.jpg" alt="איור של שבב עם מטרה של אנרגיה מתחדשת" />
       <p>
-        Intel announces its commitment to achieve net-zero greenhouse 
-        gas emissions (Scope 1 and 2) across its global operations 
-        by 2040, building on years of environmental initiatives.
+        אינטל מודיעה על מחויבות להשיג אפס פליטות גזי חממה
+        (Scope 1 ו-2) בפעילותה העולמית עד 2040.
       </p>
     </div>
 
     <!-- Card 8: 2023 -->
     <div class="centered-card">
       <h2>2023</h2>
-      <h3>Renewable Electricity</h3>
-      <img src="img/6.jpg" alt="Chip-based technology with energy concept" />
+      <h3>אנרגיה מתחדשת</h3>
+      <img src="img/6.jpg" alt="טכנולוגיה של שבב עם קונספט של אנרגיה" />
       <p>
-        The company achieves 99% renewable electricity usage worldwide, 
-        helping to drastically lower carbon emissions and driving progress 
-        toward Intel's long-term sustainability goals.
+        החברה מגיעה ל-99% שימוש באנרגיה מתחדשת ברחבי העולם,
+        ועוזרת להפחית משמעותית את פליטות הפחמן.
       </p>
     </div>
 
     <!-- Card 9: 2024 -->
     <div class="centered-card">
       <h2>2024</h2>
-      <h3>Sustainability Summit</h3>
-      <img src="img/7.jpg" alt="Semiconductor summit and innovation" />
+      <h3>כנס הקיימות</h3>
+      <img src="img/7.jpg" alt="כנס טכנולוגי וחדשנות" />
       <p>
-        Intel hosts its first Sustainability Summit, uniting suppliers, 
-        government officials, and industry leaders to collaborate on 
-        next-generation sustainable semiconductor manufacturing.
+        אינטל מארחת את כנס הקיימות הראשון שלה, ומאחדת ספקים,
+        נציגי ממשלה ומובילי תעשייה לשיתוף פעולה על ייצור מוליכים למחצה בר-קיימא.
       </p>
     </div>
   </section>
-  <p>Scroll to view timeline | Hover over cards to learn more!</p>
+  <p>גללו כדי לראות את ציר הזמן | לחצו או עברו עם העכבר על הכרטיסים כדי ללמוד עוד!</p>
 </body>
 </html>
